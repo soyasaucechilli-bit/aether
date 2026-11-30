@@ -1,0 +1,13 @@
+{
+  "name": "Aether — Your personal planner",
+  "short_name": "Aether",
+  "description": "A calmer space for your habits, plans, and calendar.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f8f6fc",
+  "theme_color": "#8575e8",
+  "icons": [
+    { "src": "/aether-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
